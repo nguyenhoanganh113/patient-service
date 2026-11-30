@@ -1,0 +1,12 @@
+### PUT updates an exisitng patient entity
+PUT http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+
+{
+  "name" : "Nguyen Van B",
+  "email" : "nguyenvanb@example.com",
+  "address": "250 Khuong Trung, Ha Noi",
+  "dateOfBirth": "2002-10-13"
+}
+
+###

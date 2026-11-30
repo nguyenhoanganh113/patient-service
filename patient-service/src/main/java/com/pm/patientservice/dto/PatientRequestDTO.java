@@ -1,8 +1,8 @@
 package com.pm.patientservice.dto;
 
+import com.pm.patientservice.dto.validators.CreatePatientValidationGroup;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 
 public record PatientRequestDTO (
@@ -20,7 +20,10 @@ public record PatientRequestDTO (
         @NotBlank(message = "Ngày sinh là bắt buộc")
         String dateOfBirth,
 
-        @NotNull(message = "Ngày đăng ký là bắt buộc")
+        @NotBlank(
+                groups = CreatePatientValidationGroup.class,
+                message = "Ngày đăng ký là bắt buộc"
+        )
         String registeredDate
 ) {
 }
