@@ -1,0 +1,13 @@
+### POST Creates a new patient entity
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name" : "Nguyen Van A",
+  "email" : "",
+  "address": "23 Ba Trieu, Ha Noi",
+  "dateOfBirth": "2002-05-27",
+  "registeredDate": "2025-12-16"
+}
+
+###
