@@ -37,4 +37,14 @@ public class GlobalExceptionHandler {
         errors.put("message", "Email address already exists");
         return ResponseEntity.badRequest().body(errors);
     }
+
+    @ExceptionHandler(PatientNotFoundException.class)
+    public ResponseEntity<Map<String, String>> handlePatientNotFoundException(
+            PatientNotFoundException ex) {
+
+
+        Map<String, String> errors = new HashMap<>();
+        errors.put("message", "Bệnh nhân không thể tìm thấy");
+        return ResponseEntity.badRequest().body(errors);
+    }
 }
